@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Scroll</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <img src="Dungeons-and-Dragons-Logo-2014.png" alt="Game Logo" class="game-logo" id="mainLogo">
+    <div id="intro-section">
+        <div class="scroll-container" id="adventureScroll">
+            <div class="roll top"></div>
+            <div class="parchment">
+                <div class="hidden-content">
+                    <h1>Journey Awaits</h1>
+                    <p>The gates are open. Gather your equipment.</p>
+                    <button class="btn-enter" onclick="enterWorld()">Enter World</button>
+                </div>
+            </div>
+            <div class="roll bottom"></div>
+            <div class="teaser-text">Click the scroll to begin your adventure!</div>
+        </div>
+    </div>
+    <div id="main-interface">
+        <nav class="nav-menu">
+            <button class="nav-item" onclick="showContent('History')">History</button>
+            <button class="nav-item" onclick="showContent('Editions')">Editions</button>
+            <button class="nav-item" onclick="showContent('Races & Classes')">Races & Classes</button>
+            <button class="nav-item" onclick="showContent('Rules')">Rules</button>
+            <button class="nav-item" onclick="showContent('Create Character')">Create Character</button>
+        </nav>
+
+        <div class="content-display" id="contentArea">
+            <h2>Welcome</h2>
+            <p>Select an option from the menu above to begin exploring the archives.</p>
+        </div>
+    </div>
+    <script src="script.js">
+
+    </script>
+
+</body>
+
+</html>
